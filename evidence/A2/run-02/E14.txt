@@ -1,0 +1,3 @@
+$ python tools/experiment.py delayed v7
+Bad delayed header rejected  |  state unchanged  |  original OK  |  replay rejected
+[exit 0]

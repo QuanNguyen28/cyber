@@ -1,0 +1,7 @@
+$ python tools/experiment.py trace v7
+1  alice to bob    chain 1  n=0  pn=0
+2  alice to bob    chain 1  n=1  pn=0
+3  bob   to alice  chain 2  n=0  pn=0
+4  alice to bob    chain 3  n=0  pn=2
+5  bob   to alice  chain 4  n=0  pn=1
+[exit 0]

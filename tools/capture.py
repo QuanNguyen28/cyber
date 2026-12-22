@@ -1,13 +1,13 @@
 """Reproduce the evidence in a NEW directory. Requires the two lab dependencies."""
 
 import datetime as dt
-from hashlib import sha256
-from importlib.metadata import version
-from pathlib import Path
 import platform
 import shlex
 import subprocess
 import sys
+from hashlib import sha256
+from importlib.metadata import version
+from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 if len(sys.argv) != 2:
@@ -60,20 +60,41 @@ for file in [
         f"{sha256(file.read_bytes()).hexdigest()}  {file.relative_to(root)}"
     )
 (out / "manifest.txt").write_text("\n".join(manifest) + "\n")
-counts = [0, 0, 3, 11, 13, 18, 18, 18]
+# Guard against a checkpoint losing one case while gaining another.
+certificates = {1, 6, 11}
+first_message = certificates | {2, 3, 5, 7, 8, 12, 13, 14}
+stream = first_message | {9, 17}
+complete = set(range(1, 19))
+expected_ids = [
+    set(),
+    set(),
+    certificates,
+    first_message,
+    stream,
+    complete,
+    complete,
+    complete,
+]
 for i, cmd in enumerate(cases):
     print(f"E{i:02d}  {cmd}", flush=True)
     result = subprocess.run(
         [sys.executable, *shlex.split(cmd)],
         cwd=root,
+        check=False,  # V0 to V4 are expected to exit with incomplete tests.
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
     )
     text = f"$ python {cmd}\n{result.stdout}[exit {result.returncode}]\n"
     (out / f"E{i:02d}.txt").write_text(text, encoding="utf-8")
-    if result.returncode != int(i < 5) or (
-        i < 8 and f"total {counts[i]}/18" not in text
-    ):
-        sys.exit("Unexpected outcome:\n" + text)
+    if result.returncode != int(i < 5):
+        sys.exit("Unexpected process exit:\n" + text)
+    if i < len(expected_ids):
+        ids = sorted(expected_ids[i])
+        label = " ".join(f"{n:02d}" for n in ids) or "none"
+        if (
+            f"Passed IDs: {label}" not in text.splitlines()
+            or f"total {len(ids)}/18" not in text
+        ):
+            sys.exit("Unexpected test results:\n" + text)
 print("All recorded outcomes matched the expected checkpoint behavior.")

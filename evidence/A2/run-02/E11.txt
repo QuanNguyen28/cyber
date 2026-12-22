@@ -1,0 +1,4 @@
+$ python tools/experiment.py order v6
+B before A: Unexpected or out-of-order message counter
+A still decrypts
+[exit 0]

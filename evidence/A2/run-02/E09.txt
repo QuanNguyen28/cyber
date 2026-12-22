@@ -1,0 +1,4 @@
+$ python tools/experiment.py rollback v5
+first: MAC check failed  unchanged=False  retry=hello  replay rejected
+after reply: MAC check failed  unchanged=False  retry=hello  replay rejected
+[exit 0]

@@ -1,10 +1,10 @@
 """Run Stanford's unchanged Question 6 driver in independent fresh interpreters."""
 
-from pathlib import Path
 import re
 import statistics
 import subprocess
 import sys
+from pathlib import Path
 
 script = Path(__file__).resolve().parents[1] / "project2/src/question_6_code.py"
 rows = []

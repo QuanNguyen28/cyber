@@ -1,0 +1,3 @@
+$ python tools/experiment.py identity v1
+PASS  alice / public bytes / private key stays local
+[exit 0]
