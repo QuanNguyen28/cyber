@@ -1,0 +1,4 @@
+$ python tools/experiment.py suite v5
+V5  required 16/16  extra 2/2  total 18/18
+Passed IDs: 01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18
+[exit 0]

@@ -1,0 +1,5 @@
+$ python tools/experiment.py suite v3
+V3  required 11/16  extra 0/2  total 11/18
+Passed IDs: 01 02 03 05 06 07 08 11 12 13 14
+First error: TypeError: object of type 'NoneType' has no len()
+[exit 1]

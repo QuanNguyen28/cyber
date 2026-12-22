@@ -1,0 +1,10 @@
+$ python tools/benchmark.py
+Trial    ECDSA gen / sign / verify (ms)     RSA gen / sign / verify (ms)
+    1        0.87       1.61       1.83     865.55       4.25       0.47
+    2        2.25       6.19       5.18    1231.09       4.43       0.51
+    3        0.85       1.40       1.60    3387.13       4.64       0.53
+    4        0.87       1.39       1.68     999.72       4.25       0.48
+    5        0.93       1.46       1.71    1524.19       4.45       0.47
+Median       0.87       1.46       1.71    1231.09       4.43       0.48
+Signature bytes (all trials): ECDSA P-384 = 96, RSA-PSS 4096 = 512
+[exit 0]

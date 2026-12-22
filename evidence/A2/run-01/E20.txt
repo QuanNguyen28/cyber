@@ -1,0 +1,4 @@
+$ python demo_conversation.py
+alice -> bob: Hi Bob - this is Alice.
+bob -> alice: Hi Alice - I received your encrypted message.
+[exit 0]

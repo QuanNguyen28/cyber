@@ -1,0 +1,15 @@
+$ python tools/test_client.py -v
+test_cache_limit_combines_two_chains (__main__.DeliveryTests.test_cache_limit_combines_two_chains) ... ok
+test_certificate_refresh_and_replacement (__main__.DeliveryTests.test_certificate_refresh_and_replacement) ... ok
+test_delayed_packets_in_independent_sessions (__main__.DeliveryTests.test_delayed_packets_in_independent_sessions) ... ok
+test_gov_and_recipient_agree_after_reordering (__main__.DeliveryTests.test_gov_and_recipient_agree_after_reordering) ... ok
+test_invalid_numbers_and_incomplete_headers (__main__.DeliveryTests.test_invalid_numbers_and_incomplete_headers) ... ok
+test_out_of_order_across_reply_and_chain_index_collision (__main__.DeliveryTests.test_out_of_order_across_reply_and_chain_index_collision) ... ok
+test_tag_failure_on_new_and_pending_messages (__main__.DeliveryTests.test_tag_failure_on_new_and_pending_messages) ... ok
+test_unverified_peer (__main__.DeliveryTests.test_unverified_peer) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.305s
+
+OK
+[exit 0]
