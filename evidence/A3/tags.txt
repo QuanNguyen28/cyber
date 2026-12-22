@@ -1,0 +1,10 @@
+acca2d4 stanford-starter
+7869231 v0
+93536b4 v1
+f16691d v2
+66ef4b3 v3
+79636dc v4
+39edade v5
+ff04367 v6
+b1b2ae3 v7
+c85c1a5 v7-final

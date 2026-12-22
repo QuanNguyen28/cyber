@@ -11,7 +11,7 @@ E11 showed the V6 receiver rejected B if A was still missing, even though E06 pa
 - E07 and E22 passed all 18 Stanford tests. E21 passed eight additional tests.
 - E12 recovered B then A. E13 processed A1, a reply, A4, A2 and A3 across a chain boundary. E14 preserved a delayed key after an authentication failure. E19 repeated the first-message and DH transition rollback checks.
 - E15 used an instance cap of two to exercise refusal and retry. E16 advanced through 32 newer messages before recovering A. E17 checked session isolation. E18 reproduced the sender order in question 3. E20 ran the classroom demo.
-- [Commands and outputs](../evidence/A2/run-01/) are from a fresh run.
+- [Commands and outputs](../evidence/A2/run-02/) are from run 02 at v7-final. The follow-up checked the exact passing IDs for each version. Only import order changed in the client after the first run. [Run 01](../evidence/A2/run-01/) remains available at v7.
 
 ## Limits
 
