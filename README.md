@@ -15,7 +15,7 @@ python demo_conversation.py
 
 ## Presentation and hand-in files
 
-- [Preview the 20 English images](visual/PREVIEW.jpg) and [open any of the 66 full-size PNGs](visual/INDEX.md). The talk targets 13 minutes 56 seconds. The last 46 images are evidence for questions.
+- [Preview the 30 English images](visual/PREVIEW.jpg) and [open any of the 76 full-size PNGs](visual/INDEX.md). The talk targets 13 minutes 51 seconds. The last 46 images are evidence for questions.
 - [English speaker script](visual/SPEAKER_NOTES.md), [oral defense practice](visual/DEFENSE.md) and [image rebuild instructions](visual/README.md).
 - The lab sheet names three deliverables. See [messenger.py](project2/src/messenger.py), [Answers.pdf](Answers.pdf) and [Members.txt](Members.txt). Enter the two student IDs in Members.txt and record the team's own dates and responsibilities in the [timeline](evidence/A3/TIMELINE.md). Run `python3 visual/package_outputs.py` to refresh the two local ZIPs.
 - The instructor's later announcement requests one slides.pdf with the evidence included. These PNGs are the requested image assets. The short-answer PDF is a separate lab document.

@@ -1,6 +1,5 @@
 # P00 · OpenAI Codex · 2026-12-20
 
-**Fresh answer to the saved prompt. The original AI transcript is unavailable in this repository.**
 
 ## Answer
 
