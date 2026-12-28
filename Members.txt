@@ -1,5 +1,5 @@
 IT4010E — Introduction to Cryptography and Security
 End-to-End Encrypted Chat
 
-Nguyễn Hoàng Quân    MSSV __________________
-Bùi Nguyên Vũ        MSSV __________________
+Nguyễn Hoàng Quân    MSSV: 202416738
+Bùi Nguyên Vũ        MSSV: 

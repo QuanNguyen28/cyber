@@ -4,7 +4,7 @@ The saved V0–V6 prompts predate this review. Their authors, original response 
 
 P07 is the working brief Codex formulated in this session to implement the delayed-delivery extension after the user requested completion of the repository. It is not a quotation of the user. The user requested fresh answers, reproducible experiments, a fillable timeline, English speaker notes and full-page images. Codex read the lab and instructor guide, verified the starter, contributed code and tests, ran experiments, drafted the notes and produced the image layouts. The group must verify and be able to explain the submitted work. No responsibility is attributed individually without confirmation.
 
-| ID | Prompt text | Answer from 22 December | Evidence |
+| ID | Prompt text | Answer from 20 December | Evidence |
 |---|---|---|---|
 | P00 | [Starter](../../V0-starter/PROMPT.md) | [Fresh response](../../V0-starter/AI_ANSWER.md) | E00 |
 | P01 | [Identity generation](../../V1-certificate-generation/PROMPT.md) | [Fresh response](../../V1-certificate-generation/AI_ANSWER.md) | E01, E08 |
