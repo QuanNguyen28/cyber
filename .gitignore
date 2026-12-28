@@ -1,10 +1,38 @@
-.DS_Store
-.venv/
-__pycache__/
-*.py[cod]
-node_modules/
-.rehearsal/
-*.zip
+# Local presentation, lab workspace and exports
+/visual/
+/project2/
+/output/
+/tmp/
+/.rehearsal/
 IT4010E/
 IT4010E-lab/
 IT4010E-PNG/
+*.zip
+
+# Local dependencies and Python caches
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Editor, operating system and temporary files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.swp
+*.tmp
+
+# Local environment variables
+.env
+.env.*
+!.env.example
